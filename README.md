@@ -32,6 +32,11 @@ vertical slices, Dishka DI and one dependency direction
 imports" rule is an executable test, not a diagram. 123 tests, ruff, mypy,
 `alembic check`, CI.
 
+**[xconnect-rework](https://github.com/ArturoProfePro/xconnect-rework)** —
+demo rework of a B2B fiber-optics catalogue: Next.js 16 App Router with RSC,
+Prisma 7, Tailwind 4, zod at every boundary. 48 unit and 28 Playwright tests,
+including axe WCAG checks and mobile overflow.
+
 **Private, available on request**
 
 - **ClipRadar** — async Twitch highlight detector and 9:16 renderer:
