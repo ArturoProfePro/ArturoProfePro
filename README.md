@@ -2,7 +2,7 @@
 
 **AI-native full-stack engineer** — Python/PostgreSQL + Next.js. I build working products fast, then ship them with tests, docs and deploy.
 
-[Portfolio](https://artur-portfolio-ecru.vercel.app) · [Email](mailto:arturopro340@gmail.com) · Open to contract work and backend/fullstack roles.
+[Portfolio](https://artur-portfolio-ecru.vercel.app) · [Telegram](https://t.me/ArturoPro346) · [Email](mailto:arturopro340@gmail.com) · Open to contract work and backend/fullstack roles.
 
 ## What I do
 
@@ -63,4 +63,4 @@ I use AI as an accelerator, not as a replacement for engineering: I review the c
 - Веб-приложения и MVP — от 90 000 ₽
 - Аудит и починка ИИ-кода — от 10 000 ₽
 
-Почта: [arturopro340@gmail.com](mailto:arturopro340@gmail.com)
+Telegram: [@ArturoPro346](https://t.me/ArturoPro346) · Почта: [arturopro340@gmail.com](mailto:arturopro340@gmail.com)
