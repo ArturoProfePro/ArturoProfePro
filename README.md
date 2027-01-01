@@ -15,7 +15,7 @@ I use AI as an accelerator, not as a replacement for engineering: I review the c
 
 ## Selected work
 
-**[menio](https://github.com/ArturoProfePro/menio)** — multi-tenant restaurant SaaS: QR menu, orders, payment ledger, POS adapters. Tenant isolation is enforced by Postgres (`FORCE ROW LEVEL SECURITY`, `SET LOCAL app.tenant_id`), money is an append-only journal, POS integrations share one contract suite. FastAPI + SQLAlchemy 2 + Next.js 16. **218 backend tests** including RLS isolation and query-count regressions. [Live admin](https://menio-admin.vercel.app/login) · [Live guest menu](https://menio-guest-beta.vercel.app)
+**[menio](https://github.com/ArturoProfePro/menio)** — multi-tenant restaurant SaaS: QR menu, orders, payment ledger, POS adapters. Tenant isolation is enforced by Postgres (`FORCE ROW LEVEL SECURITY`, `SET LOCAL app.tenant_id`), money is an append-only journal, POS integrations share one contract suite. FastAPI + SQLAlchemy 2 + Next.js 16. **218 backend tests** including RLS isolation and query-count regressions; local demo stack starts from the README.
 
 **[youtube-backend](https://github.com/ArturoProfePro/youtube-backend)** — video platform API: accounts and channels, subscriptions, uploads, feed, likes, threaded comments, playlists, watch progress. A modular monolith with vertical slices and Dishka DI; the "no cross-module model imports" rule is an executable test. **123 tests** on real Postgres and Redis, ruff, mypy, `alembic check`, CI.
 
