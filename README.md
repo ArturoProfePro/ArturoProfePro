@@ -28,9 +28,12 @@ Also available for **AI automation & RAG**, **Telegram bots / Mini Apps** and **
 
 **[menio](https://github.com/ArturoProfePro/menio)** — multi-tenant restaurant SaaS: QR menu, orders, payment ledger, POS adapters. Tenant isolation is enforced by Postgres (`FORCE ROW LEVEL SECURITY`, `SET LOCAL app.tenant_id`), money is an append-only journal, POS integrations share one contract suite. FastAPI + SQLAlchemy 2 + Next.js 16. **218 backend tests** including RLS isolation and query-count regressions.
 
-More public work is being rebuilt around production-grade AI automation:
+**[FollowUp Copilot](https://github.com/ArturoProfePro/followup-copilot)** — AI follow-up planner for B2B sales: deterministic rules (stop lists, linked groups, frequency, working days), LLM guardrails against fabricated numbers/dates/links, human review and XLSX/CSV export with no auto-send. Next.js 16, PostgreSQL 18 + Drizzle, Zod, ExcelJS, Playwright + axe. **285 tests**, 21 e2e checks, 30 golden guardrail cases and a 15/15 UI audit.
+
+**[Vocalremover](https://github.com/ArturoProfePro/vocalremover)** — audio source separation into vocals and instrumental: CLI on audio-separator (BS-RoFormer / MelBand / MDX / Demucs), Telegram bot and Mini App, GPU queue on a VPS via MVSEP API with optional Colab fallback. Python 3.14, PyTorch, ffmpeg, Docker. **19 unit tests**.
+
+More public work is being built around production-grade AI automation:
 - **AI App Rescue audit** — automated security/production-readiness report for AI-built apps (in progress)
-- **FollowUp Copilot** — AI follow-up assistant for B2B sales with deterministic guardrails (in progress)
 - **Spec2Sheet** — PDF specification → Excel template agent (in progress)
 
 ## Stack
